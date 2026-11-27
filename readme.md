@@ -27,6 +27,9 @@ This dataset and model would be of use to those looking to engage with primary s
 
 ## Files List
 1.[Influences.md](Influences.md): (in-progress) Works that inspired & informed my own. 
+
 2.[mutha_scrap_code.ipynb](mutha_scrap_code.ipynb): Code template for scraping MUTHA articles. 
+
 3.[sp.ipynb](sp.ipynb): Scrape of my blog, "The Secret Pregnancy."
+
 4.[full_text.txt](full_text.txt): All my writing compiled into one text file. 
