@@ -33,3 +33,13 @@ This dataset and model would be of use to those looking to engage with primary s
 3.[sp.ipynb](sp.ipynb): Scrape of my blog, "The Secret Pregnancy."
 
 4.[full_text.txt](full_text.txt): All my writing compiled into one text file. 
+
+5.[text_to_sentences_final.ipynb](text_to_sentences_final.ipynb):Tokenizing the text file with NLTK.
+
+6.[full_text_csv.csv](full_text_csv.csv): The csv file of tokenized lines; 57,000 total. 
+
+7.[fine_tune2.ipynb](fine_tune2.ipynb): Initial training of my model.
+
+8.[contents.txt](contents.txt): MUTHA article 1
+
+9.[compare.txt](compare.txt): MUTHA article 2
