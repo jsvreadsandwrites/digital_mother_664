@@ -43,3 +43,25 @@ This dataset and model would be of use to those looking to engage with primary s
 8.[contents.txt](contents.txt): MUTHA article 1
 
 9.[compare.txt](compare.txt): MUTHA article 2
+
+10.[birth.txt](birth.txt): MUTHA article 3
+
+11.[porch.txt](porch.txt): MUTHA article 4
+
+12.[days.txt](days.txt): MUTHA article 5
+
+13.[covid.txt](covid.txt): MUTHA article 6
+
+14.[shut.txt](shut.txt): MUTHA article 7
+
+15.[nuclear.txt](nuclear.txt): MUTHA article 8
+
+16.[bed.txt](bed.txt): MUTHA article 9
+
+17.[bath.txt](bath.txt): MUTHA article 10
+
+18.[home.txt](home.txt): MUTHA article 11
+
+19.[sobbing.txt](sobbing.txt): MUTHA article 12
+
+20.[bitch.txt](bitch.txt): MUTHA article 13
