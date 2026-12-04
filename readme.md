@@ -1,4 +1,4 @@
-# "Motherhood is a Thing; Isn't It Obvious?"
+# "A Mother is Born and We are Related."
 Creating a digital twin of my mothering self. 
 
 ## Project Description
