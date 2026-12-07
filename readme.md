@@ -34,6 +34,8 @@ This dataset and model would be of use to those looking to engage with primary s
 
 4.[text_to_sentences_final.ipynb](text_to_sentences_final.ipynb):Tokenizing the text file with NLTK.
 
+5.[digital_mother_model.ipynb](digital_mother_model.ipynb): Model code.
+
 5.[fine_tune2.ipynb](fine_tune2.ipynb): Initial training of my model.
 
 6.[digital_mother_inference_sample_code.ipynb](digital_mother_inference_sample_code.ipynb): Code template for running inference with model.
