@@ -28,6 +28,7 @@ This dataset and model would be of use to those looking to engage with primary s
 ## Files List
 1.[Influences.md](Influences.md): (in-progress) Works that inspired & informed my own. 
 
+
 2.[mutha_scrap_code.ipynb](mutha_scrap_code.ipynb): Code template for scraping MUTHA articles. 
 
 3.[sp.ipynb](sp.ipynb): Scrape of my blog, "The Secret Pregnancy."
@@ -40,44 +41,45 @@ This dataset and model would be of use to those looking to engage with primary s
 
 6.[digital_mother_inference_sample_code.ipynb](digital_mother_inference_sample_code.ipynb): Code template for running inference with model.
 
+7.[model_take_2.ipynb](model_take_2.ipynb): Notebook with bulk of model inference and interaction.
 
 
-4.[full_text.txt](full_text.txt): All my writing compiled into one text file. 
+8.[full_text.txt](full_text.txt): All my writing compiled into one text file. 
 
-5.[full_text2.txt](full_text2.txt): All model outputs compiled into one text file.
+9.[full_text2.txt](full_text2.txt): All model outputs compiled into one text file.
 
-6.[full_text2_csv.csv](full_text2_csv.csv): All model outputs tokenized into sentences and saved as .csv
+10.[full_text2_csv.csv](full_text2_csv.csv): All model outputs tokenized into sentences and saved as .csv
 
-6.[full_text_csv.csv](full_text_csv.csv): The csv file of tokenized lines; 57,000 total. 
+11.[full_text_csv.csv](full_text_csv.csv): The csv file of tokenized lines; 57,000 total. 
 
-7.
 
-8.[contents.txt](contents.txt): MUTHA article 1
+12.[contents.txt](contents.txt): MUTHA article 1
 
-9.[compare.txt](compare.txt): MUTHA article 2
+13.[compare.txt](compare.txt): MUTHA article 2
 
-10.[birth.txt](birth.txt): MUTHA article 3
+14.[birth.txt](birth.txt): MUTHA article 3
 
-11.[porch.txt](porch.txt): MUTHA article 4
+15.[porch.txt](porch.txt): MUTHA article 4
 
-12.[days.txt](days.txt): MUTHA article 5
+16.[days.txt](days.txt): MUTHA article 5
 
-13.[covid.txt](covid.txt): MUTHA article 6
+17.[covid.txt](covid.txt): MUTHA article 6
 
-14.[shut.txt](shut.txt): MUTHA article 7
+18.[shut.txt](shut.txt): MUTHA article 7
 
-15.[nuclear.txt](nuclear.txt): MUTHA article 8
+19.[nuclear.txt](nuclear.txt): MUTHA article 8
 
-16.[bed.txt](bed.txt): MUTHA article 9
+20.[bed.txt](bed.txt): MUTHA article 9
 
-17.[bath.txt](bath.txt): MUTHA article 10
+21.[bath.txt](bath.txt): MUTHA article 10
 
-18.[home.txt](home.txt): MUTHA article 11
+22.[home.txt](home.txt): MUTHA article 11
 
-19.[sobbing.txt](sobbing.txt): MUTHA article 12
+23.[sobbing.txt](sobbing.txt): MUTHA article 12
 
-20.[bitch.txt](bitch.txt): MUTHA article 13
+24.[bitch.txt](bitch.txt): MUTHA article 13
 
-21.Folder: Model Outputs: Outputs from model as .txt files. 
 
-21.[readme.md](readme.md): This file. 
+25.Folder: Model Outputs: Outputs from model as .txt files. 
+
+26.[readme.md](readme.md): This file. 
