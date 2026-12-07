@@ -32,17 +32,23 @@ This dataset and model would be of use to those looking to engage with primary s
 
 3.[sp.ipynb](sp.ipynb): Scrape of my blog, "The Secret Pregnancy."
 
+4.[text_to_sentences_final.ipynb](text_to_sentences_final.ipynb):Tokenizing the text file with NLTK.
+
+5.[fine_tune2.ipynb](fine_tune2.ipynb): Initial training of my model.
+
+6.[digital_mother_inference_sample_code.ipynb](digital_mother_inference_sample_code.ipynb): Code template for running inference with model.
+
+
+
 4.[full_text.txt](full_text.txt): All my writing compiled into one text file. 
 
 5.[full_text2.txt](full_text2.txt): All model outputs compiled into one text file.
 
 6.[full_text2_csv.csv](full_text2_csv.csv): All model outputs tokenized into sentences and saved as .csv
 
-5.[text_to_sentences_final.ipynb](text_to_sentences_final.ipynb):Tokenizing the text file with NLTK.
-
 6.[full_text_csv.csv](full_text_csv.csv): The csv file of tokenized lines; 57,000 total. 
 
-7.[fine_tune2.ipynb](fine_tune2.ipynb): Initial training of my model.
+7.
 
 8.[contents.txt](contents.txt): MUTHA article 1
 
