@@ -36,6 +36,8 @@ This dataset and model would be of use to those looking to engage with primary s
 
 5.[full_text2.txt](full_text2.txt): All model outputs compiled into one text file.
 
+6.[full_text2_csv.csv](full_text2_csv.csv): All model outputs tokenized into sentences and saved as .csv
+
 5.[text_to_sentences_final.ipynb](text_to_sentences_final.ipynb):Tokenizing the text file with NLTK.
 
 6.[full_text_csv.csv](full_text_csv.csv): The csv file of tokenized lines; 57,000 total. 
