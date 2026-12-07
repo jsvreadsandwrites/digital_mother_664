@@ -70,4 +70,6 @@ This dataset and model would be of use to those looking to engage with primary s
 
 20.[bitch.txt](bitch.txt): MUTHA article 13
 
+21.Folder: Model Outputs: Outputs from model as .txt files. 
+
 21.[readme.md](readme.md): This file. 
